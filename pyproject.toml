@@ -1,0 +1,8 @@
+[project]
+name = "dice-bot"
+version = "1.0.0"
+description = "dice-bot"
+requires-python = ">=3.9"
+
+[tool.ruff]
+line-length = 100
